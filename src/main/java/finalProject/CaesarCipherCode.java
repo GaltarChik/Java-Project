@@ -5,7 +5,6 @@ import q8.HashMapGenerics;
 public class CaesarCipherCode {
     public static final String ENGLISH_ALPHABET = "abcdefghijklmnopqrstuvwxyz";
 
-
     public static String encrypt(String message, int shift) {
 
         message = message.toLowerCase();
